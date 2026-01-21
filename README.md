@@ -1,4 +1,4 @@
-# Student Upload Project
+# File uploads using multer In cloudinary
 
 A simple Node.js project to learn **file uploads** using **Multer** and **Cloudinary**, with **MongoDB** as the database.
 
@@ -26,19 +26,20 @@ A simple Node.js project to learn **file uploads** using **Multer** and **Cloudi
 
 ## Project Structure
 
+```plaintext
 project-folder/
 │
 ├─ config/
-│ └─ db.js
+│   └─ db.js
 ├─ controllers/
-│ └─ studentController.js
+│   └─ studentController.js
 ├─ middlewares/
-│ └─ multer.js
+│   └─ multer.js
 ├─ models/
-│ └─ studentModel.js
+│   └─ studentModel.js
 ├─ routes/
-│ └─ studentRoutes.js
-├─ uploads/ # optional, local uploads (for testing)
+│   └─ studentRoutes.js
+├─ uploads/         # optional, local uploads (for testing)
 ├─ server.js
 ├─ package.json
 └─ .envSample
